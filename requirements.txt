@@ -1,0 +1,13 @@
+# Основные зависимости для Telegram бота
+aiogram>=3.22.0
+python-dotenv>=1.1.0
+
+# Google API зависимости
+google-auth>=2.40.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.179.0
+
+# Дополнительные зависимости
+aiohttp>=3.9.0
+asyncio

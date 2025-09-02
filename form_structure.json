@@ -1,0 +1,250 @@
+{
+  "formId": "1guJPZ1OPsderQPJCFK3dbZG1EqrYv69c887je5CabKc",
+  "info": {
+    "title": "Заявка на техническое обслуживание. ",
+    "description": "Напишите максимально развернутый ответ. От этого зависит скорость выполнение работы.",
+    "documentTitle": "Заявка "
+  },
+  "settings": {
+    "emailCollectionType": "DO_NOT_COLLECT"
+  },
+  "revisionId": "000001d9",
+  "responderUri": "https://docs.google.com/forms/d/e/1FAIpQLSdjNJ4Hno0enwgrgn9mpSk5EI34X-0yB5NatkWiZ2e2uFul3w/viewform",
+  "items": [
+    {
+      "itemId": "7164f333",
+      "title": "Номер кабинета",
+      "questionItem": {
+        "question": {
+          "questionId": "0dd7c074",
+          "required": true,
+          "textQuestion": {}
+        }
+      }
+    },
+    {
+      "itemId": "707878ad",
+      "title": "ФИО преподавателя",
+      "questionItem": {
+        "question": {
+          "questionId": "50890e37",
+          "required": true,
+          "textQuestion": {}
+        }
+      }
+    },
+    {
+      "itemId": "7872608e",
+      "title": "Как с вами можно связаться в случае дополнительных вопросов? ",
+      "description": " Напишите ваш телефон, соц. сети (желательно Телеграм, Вацап, Сферум и др.)",
+      "questionItem": {
+        "question": {
+          "questionId": "7e334b36",
+          "required": true,
+          "textQuestion": {
+            "paragraph": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "5b478ed6",
+      "title": "С чем связана проблема?",
+      "questionItem": {
+        "question": {
+          "questionId": "2ad576f0",
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {
+                "value": "С компьютером",
+                "goToSectionId": "3c704c90"
+              },
+              {
+                "value": "С принтером",
+                "goToSectionId": "6cb1605a"
+              },
+              {
+                "value": "С интернетом",
+                "goToSectionId": "1c454ee6"
+              },
+              {
+                "value": "Другое",
+                "goToSectionId": "4509820f"
+              },
+              {
+                "value": "Телефон",
+                "goToSectionId": "42f874a0"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "itemId": "42f874a0",
+      "pageBreakItem": {},
+      "title": "Опишите проблему.",
+      "description": "Выберите из списка или напишите свой вариант."
+    },
+    {
+      "itemId": "4aeeda88",
+      "title": "В чем заключается неисправность?",
+      "questionItem": {
+        "question": {
+          "questionId": "6676e66a",
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {
+                "value": "На телефоне сообщение \"Нет Ответа\" И/ИЛИ звонок не происходит"
+              },
+              {
+                "value": "Телефон отсутствует в кабинете"
+              },
+              {
+                "isOther": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "itemId": "3c704c90",
+      "pageBreakItem": {},
+      "title": "Описание проблемы с компьютером."
+    },
+    {
+      "itemId": "4834d5f7",
+      "title": "Напишите хронологический порядок ваших действий.",
+      "description": "Опишите, при каких действиях появляется проблема \nПример:\nВключаю компьютер.\nСтавлю на печать.\nОшибка принтера.",
+      "questionItem": {
+        "question": {
+          "questionId": "70b86386",
+          "required": true,
+          "textQuestion": {
+            "paragraph": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "6cb1605a",
+      "pageBreakItem": {},
+      "title": "Описание проблемы с принтером."
+    },
+    {
+      "itemId": "4f436bb2",
+      "title": "В чем заключается проблема с принтером?",
+      "questionItem": {
+        "question": {
+          "questionId": "02e6e423",
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {
+                "value": "Принтер не включается"
+              },
+              {
+                "value": "Принтер плохо печатает"
+              },
+              {
+                "value": "Закончились чернила"
+              },
+              {
+                "isOther": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "itemId": "2c58b4c8",
+      "title": "Выберете модель принтера.",
+      "questionItem": {
+        "question": {
+          "questionId": "3cfa9584",
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {
+                "value": "Pantum BM5100"
+              },
+              {
+                "value": "Xerox B225"
+              },
+              {
+                "value": "Pantum M6800FD"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "itemId": "1f519522",
+      "title": "Напишите хронологический порядок ваших действий.",
+      "description": "Опишите, при каких действиях появляется проблема \nПример:\nВключаю компьютер.\nСтавлю на печать.\nОшибка принтера.",
+      "questionItem": {
+        "question": {
+          "questionId": "40ab89a4",
+          "required": true,
+          "textQuestion": {
+            "paragraph": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "1c454ee6",
+      "pageBreakItem": {},
+      "title": "Описание проблемы с интернетом."
+    },
+    {
+      "itemId": "131f75c7",
+      "title": "Напишите хронологический порядок ваших действий.",
+      "description": "Опишите, при каких действиях появляется проблема \nПример:\nВключаю компьютер.\nСтавлю на печать.\nОшибка принтера.",
+      "questionItem": {
+        "question": {
+          "questionId": "1d32bc15",
+          "required": true,
+          "textQuestion": {
+            "paragraph": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "4509820f",
+      "pageBreakItem": {},
+      "title": "Другая проблема."
+    },
+    {
+      "itemId": "736e4c34",
+      "title": "Напишите хронологический порядок ваших действий.",
+      "description": "Опишите, при каких действиях появляется проблема \nПример:\nВключаю компьютер.\nСтавлю на печать.\nОшибка принтера.",
+      "questionItem": {
+        "question": {
+          "questionId": "37bd9f50",
+          "required": true,
+          "textQuestion": {
+            "paragraph": true
+          }
+        }
+      }
+    }
+  ],
+  "linkedSheetId": "1DyUa8V2JmLxfc9jls0ZXrPz-AMXKvRBdl3WDABOtn9A",
+  "publishSettings": {
+    "publishState": {
+      "isPublished": true,
+      "isAcceptingResponses": true
+    }
+  }
+}

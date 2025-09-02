@@ -1,0 +1,13 @@
+# Скопируйте этот файл в .env и заполните своими данными
+
+# Telegram Bot Token (получите у @BotFather)
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+
+# Google API credentials (оставьте как есть)
+GOOGLE_CREDENTIALS_FILE=token.json
+
+# Google Form ID (из URL формы)
+FORM_ID=your_google_form_id_here
+
+# Ваш Telegram User ID (получите у @userinfobot)
+YOUR_TELEGRAM_ID=your_telegram_user_id_here
